@@ -1,0 +1,14 @@
+requirement,test,expected,actual
+R1,T01,invalid-id,invalid-id
+R1,T02,invalid-participants,invalid-participants
+R2,T03,accepted,accepted
+R2,T04,group-too-large,group-too-large
+R3,T05,manual-review,manual-review
+R3,T06,route-unavailable,route-unavailable
+R4,T07,duplicate-retry,duplicate-retry
+R4,T08,id-conflict,id-conflict
+R4,T09,"(1, 1)","(1, 1)"
+R5,T10,accepted,accepted
+R5,T11,slot-full,slot-full
+R5,T12,accepted,accepted
+R6,T13,True,True
